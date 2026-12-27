@@ -13,5 +13,12 @@
     "axios": "^1.7.3",
     "dotenv": "^16.4.5",
     "express": "^4.19.2"
+  },
+  "resolutions": {
+    "**/body-parser/qs": "6.17.2",
+    "**/express/qs": "6.17.2",
+    "**/express/body-parser": "1.20.9",
+    "**/express/path-to-regexp": "0.1.13",
+    "**/express/serve-static": "1.16.3"
   }
 }
